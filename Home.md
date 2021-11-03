@@ -9,4 +9,4 @@ Aquí verás cosas introducidas oficiales en el datapack de la modalidad
 
 Te recomendamos pasar por los siguientes artículos de la wiki
 
-- [Qué pasa cuando mueres]8https://github.com/tacozyt/amtcore/wiki/Qu%C3%A9-pasa-cuando-mueres)
+- [Qué pasa cuando mueres](https://github.com/tacozyt/amtcore/wiki/Qu%C3%A9-pasa-cuando-mueres)
