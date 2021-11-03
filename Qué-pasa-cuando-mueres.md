@@ -15,3 +15,4 @@ AVISO: Si usas totems, **no recibirás la pantalla de muerte, ni tu muerte será
 
 - Al mostrar la pantalla de AmatistaMT, se reproducirá el sonido de cuando derrotas a la dragona del end
 - (Ésto no está arreglado aún en el desarrollo del datapack) Verás una pantalla con un **Game Over** y un rugido de la dragona del end
+- Tu muerte será registrada, para que los admins sepan cuántas veces moriste, **no afecta nada al gameplay, sólo es información**
